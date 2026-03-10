@@ -1,0 +1,7 @@
+{
+  "name": "Zoomer’s Lit Lab - Global Study Hub",
+  "description": "A futuristic, bite-sized educational portal featuring study hacks, curated conceptual videos, PDF resources, and an AI study buddy. Designed with a Cyberpunk aesthetic for the modern learner.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
